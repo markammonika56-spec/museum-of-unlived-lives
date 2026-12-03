@@ -1,0 +1,21 @@
+THE MUSEUM OF UNLIVED LIVES — WEBSITE FILES
+
+FILES
+- index.html: sales page
+- thank-you.html: post-payment thank-you/download page
+- The-Museum-of-Unlived-Lives.pdf: the ebook file
+
+BEFORE PUBLISHING
+1. Open index.html in a text editor.
+2. Find BOTH occurrences of YOUR_PAYMENT_LINK.
+3. Replace each with your payment gateway's payment URL (or replace both href values with your payment link).
+4. Keep all three files in the same website folder.
+5. Upload the files to your website hosting/GitHub Pages.
+
+PAYMENT GATEWAY REDIRECT
+After publishing, set your payment gateway's successful-payment redirect/custom URL to:
+https://YOUR-DOMAIN/thank-you.html
+Use your actual published website URL.
+
+IMPORTANT DELIVERY NOTE
+This is a simple static download page. Anyone who knows the thank-you page URL or direct PDF URL may be able to access/share the file. A redirect alone does not verify payment. For stronger protection, use the payment provider's gated digital delivery or a server-side/webhook-based download system.
